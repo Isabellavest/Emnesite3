@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+    <title>Tjek din vandkvalitet i din kommune</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png?v=2">
+    <link rel="manifest" href="favicon_io/site.webmanifest?v=2">
+
+</head>
+
+<body>
+    <!-- ===== Header / Navigation ===== -->
+    <header class="site">
+        <div class="topbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/LOGO.webp" alt="Mit logo" width="120">
+                </a>
+            </div>
+
+            <nav id="site-nav" class="main-nav" aria-label="Hovedmenu">
+                <ul class="menu">
+                    <li class="has-sub">
+                        <a href="produkter.html">Produkter</a>
+                        <div class="submenu">
+                            <div class="mega-inner mega-3">
+                                <ul class="mega-list">
+                                    <li><a href="produkter.html#vandfilter">Vandfilter</a></li>
+                                    <li><a href="produkter.html#brusehoved">Brusehoved</a></li>
+                                    <li><a href="produkter.html#tilbehor">Tilbehør</a></li>
+                                </ul>
+
+                                <a class="mega-card" href="produkter.html#vandfilter">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Stortfilter.webp" alt="Vandfilter">
+                                    </div>
+                                    <h4>Vandfilter</h4>
+                                    <p>Reducerer pesticider, PFAS og tungmetaller i vandet.</p>
+                                </a>
+
+                                <a class="mega-card" href="produkter.html#brusehoved">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Brusehoved.webp" alt="Brusehoved">
+                                    </div>
+                                    <h4>Brusehoved</h4>
+                                    <p>Filtreret brusevand for sundere hud og hår.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="has-sub">
+                        <a href="information.html">Information</a>
+                        <div class="submenu">
+                            <div class="mega-inner mega-3">
+                                <ul class="mega-list">
+                                    <li><a href="information.html#omos">Om os</a></li>
+                                    <li><a href="information.html#videnskaben">Videnskaben</a></li>
+                                    <li><a href="danmarkskort.html">Tjek din vandkvalitet</a></li>
+                                    <li><a href="information.html#installation">Installation</a></li>
+                                </ul>
+
+                                <a class="mega-card" href="information.html#videnskaben">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Salt.webp" alt="Salt">
+                                        <img src="Images/Kul.webp" alt="Aktivt kul">
+                                    </div>
+                                    <h4>Videnskaben</h4>
+                                    <p>Bag filteret – dokumenteret effektiv filtrering.</p>
+                                </a>
+
+                                <a class="mega-card mega-card--map" href="danmarkskort.html">
+                                    <div class="mega-thumb">
+                                        <img src="Images/danmarkskort.webp" alt="Vandkvalitet i Danmark">
+                                    </div>
+                                    <h4>Vandkvalitet</h4>
+                                    <p>Se vandkvaliteten i din kommune på kortet.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="has-sub">
+                        <a href="information.html#omos">Om os</a>
+                        <div class="submenu">
+                            <div class="mega-inner mega-3">
+                                <ul class="mega-list">
+                                    <li><a href="information.html#kontakt">Kontakt os</a></li>
+                                    <li><a href="information.html#returnering">Returnering</a></li>
+                                    <li><a href="information.html#abonnement">Abonnement</a></li>
+                                </ul>
+
+                                <a class="mega-card" href="produkter.html#vandfilter">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Stortfilter.webp" alt="Vandfilter">
+                                    </div>
+                                    <h4>Vandfilter</h4>
+                                    <p>Reducerer pesticider, PFAS og tungmetaller.</p>
+                                </a>
+
+                                <a class="mega-card" href="produkter.html#brusehoved">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Brusehoved.webp" alt="Brusehoved">
+                                    </div>
+                                    <h4>Brusehoved</h4>
+                                    <p>Filtreret brusevand for hud og hår.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="has-sub">
+                        <a href="danmarkskort.html" aria-current="page">Tjek din vandkvalitet</a>
+                        <div class="submenu">
+                            <div class="mega-inner mega-3">
+                                <ul class="mega-list">
+                                    <li><a href="information.html#omos">Om os</a></li>
+                                    <li><a href="information.html#videnskaben">Videnskaben</a></li>
+                                    <li><a href="danmarkskort.html">Tjek din vandkvalitet</a></li>
+                                    <li><a href="information.html#installation">Installation</a></li>
+                                </ul>
+
+                                <a class="mega-card" href="information.html#videnskaben">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Salt.webp" alt="Salt">
+                                        <img src="Images/Kul.webp" alt="Aktivt kul">
+                                    </div>
+                                    <h4>Videnskaben</h4>
+                                    <p>Bag filteret – dokumenteret effektiv filtrering.</p>
+                                </a>
+
+                                <a class="mega-card mega-card--map" href="danmarkskort.html">
+                                    <div class="mega-thumb">
+                                        <img src="Images/danmarkskort.webp" alt="Vandkvalitet i Danmark">
+                                    </div>
+                                    <h4>Vandkvalitet</h4>
+                                    <p>Se vandkvaliteten i din kommune på kortet.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Søgning skal være et LI direkte i UL (ikke en DIV inde i UL) -->
+                    <li id="site-search" class="menu-search">
+                        <form class="site-search" role="search" action="search.html" method="get">
+                            <label for="q" class="sr-only">Søg</label>
+                            <span class="search-label">Søg</span>
+                            <input id="q" name="q" type="search" placeholder="" autocomplete="off">
+                            <button class="search-btn" aria-label="Søg">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                                    focusable="false">
+                                    <circle cx="11" cy="11" r="7"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                            </button>
+                        </form>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="burger" aria-label="Åbn menu" aria-controls="site-nav" aria-expanded="false">
+                <span class="burger-bar"></span><span class="burger-bar"></span><span class="burger-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Intro -->
+        <section class="watercheck-intro">
+            <h1>Tjek vandkvaliteten i din kommune</h1>
+            <p>Påvirkninger fra landbrug, industri og husholdninger kan medføre, at det danske grundvand indeholder
+                forskellige forurenende stoffer. Herunder kan du undersøge den aktuelle vandkvalitet i din kommune.</p>
+        </section>
+
+        <!-- Pesticid-afsnit (tekst + kort) -->
+        <section class="section container">
+            <p class="kilde"><strong>Kilde:</strong> Danmarks Naturfredningsforening</p>
+            <h2>Pesticider i din kommune</h2>
+            <p>Mellem 2017 og 2022 er der målt pesticidrester over 0,01 µg/l i en andel af de danske vandforsyninger.
+                Grænsen for pesticider i drikkevand er 0,1 µg/l. Selvom boringer med for høje værdier typisk lukkes,
+                dukker der fortsat fund op.</p>
+            <img src="Images/danmarkskort.webp" alt="Pesticidfund – Danmarkskort">
+        </section>
+
+        <!-- 🔹 HAZARD-KORTENE (isolér disse klasser i CSS) -->
+        <!-- HAZARDS (vandindhold) – on-brand cards -->
+        <section class="water-hazards" aria-labelledby="hazards-title">
+            <div class="water-hazards__inner">
+                <h2 id="hazards-title">Dit vand kan muligvis indeholde</h2>
+                <p class="water-hazards__sub">
+                    Overblik over de mest almindelige uønskede stoffer – og hvorfor filtrering gør en forskel.
+                </p>
+
+                <div class="water-hazards__grid">
+                    <!-- Pesticider -->
+                    <article class="haz-card">
+                        <div class="haz-card__icon">
+                            <img src="Images/pesticider.webp" alt="" loading="lazy" />
+                        </div>
+                        <h3>Pesticider</h3>
+                        <p class="haz-card__intro">
+                            Nedbrydningsprodukter fra landbrug kan findes i drikkevandet.
+                        </p>
+                        <ul class="haz-card__chips" aria-label="Eksempler">
+                            <li>Desphenyl-chloridazon</li>
+                            <li>2,6-Dichlorbenzamid (BAM)</li>
+                            <li>Glyphosat-rester</li>
+                        </ul>
+                        <details class="haz-card__details">
+                            <summary>Mere info</summary>
+                            <p>Aktivt kul + ionbytter reducerer udvalgte pesticider markant, uden at fjerne de gode
+                                mineraler.
+                            </p>
+                        </details>
+                        <a class="haz-card__cta" href="produkter.html#vandfilter"
+                            aria-label="Se filtre mod pesticider">Se
+                            passende filtre</a>
+                    </article>
+
+                    <!-- Tungmetaller -->
+                    <article class="haz-card">
+                        <div class="haz-card__icon">
+                            <img src="Images/Tungmetaller.webp" alt="" loading="lazy" />
+                        </div>
+                        <h3>Tungmetaller</h3>
+                        <p class="haz-card__intro">
+                            Kan komme fra gamle rør eller lokale kilder.
+                        </p>
+                        <ul class="haz-card__chips" aria-label="Eksempler">
+                            <li>Bly</li>
+                            <li>Kobber</li>
+                            <li>Chrom</li>
+                        </ul>
+                        <details class="haz-card__details">
+                            <summary>Mere info</summary>
+                            <p>Specielle medier binder metaller og sænker koncentrationerne til under grænseværdier.</p>
+                        </details>
+                        <a class="haz-card__cta" href="produkter.html#vandfilter"
+                            aria-label="Se filtre mod tungmetaller">Se
+                            passende filtre</a>
+                    </article>
+
+                    <!-- PFAS -->
+                    <article class="haz-card">
+                        <div class="haz-card__icon">
+                            <img src="Images/PFAS.webp" alt="" loading="lazy" />
+                        </div>
+                        <h3>PFAS</h3>
+                        <p class="haz-card__intro">
+                            “Evighedskemikalier” fra industrien – kræver effektiv adsorption.
+                        </p>
+                        <ul class="haz-card__chips" aria-label="Eksempler">
+                            <li>PFOS</li>
+                            <li>PFOA</li>
+                            <li>PFHxS</li>
+                        </ul>
+                        <details class="haz-card__details">
+                            <summary>Mere info</summary>
+                            <p>Høj-præstations kul og avancerede medier målretter PFAS’ers lange kulkæder.</p>
+                        </details>
+                        <a class="haz-card__cta" href="produkter.html#vandfilter" aria-label="Se filtre mod PFAS">Se
+                            passende
+                            filtre</a>
+                    </article>
+
+                    <!-- Kalk -->
+                    <article class="haz-card">
+                        <div class="haz-card__icon">
+                            <img src="Images/Kalk.webp" alt="" loading="lazy" />
+                        </div>
+                        <h3>Kalk</h3>
+                        <p class="haz-card__intro">
+                            Hårdhed giver aflejringer og tør hud – uden at være sundhedsskadelig.
+                        </p>
+                        <ul class="haz-card__chips" aria-label="Eksempler">
+                            <li>Ca²⁺</li>
+                            <li>Mg²⁺</li>
+                            <li>Hårdhedsgrader</li>
+                        </ul>
+                        <details class="haz-card__details">
+                            <summary>Mere info</summary>
+                            <p>Skånsom reduktion forbedrer smag og skåner apparater – mineralbalance bevares.</p>
+                        </details>
+                        <a class="haz-card__cta" href="produkter.html#brusehoved"
+                            aria-label="Se brusefiltre mod kalk">Se
+                            brusefiltre</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Vandhårdhed -->
+        <section class="section container">
+            <h2>Tjek vandhårdheden i din kommune</h2>
+            <img src="Images/Danmarkskort2.webp" alt="Vandhårdhed i Danmark">
+        </section>
+
+        <!-- Dansk vandforsynings urenheder -->
+        <section class="contaminants-hero">
+            <div class="contaminants-wrap">
+                <div class="contaminants-copy">
+                    <h1>Dansk<br>vandforsynings<br>urenheder</h1>
+                    <p>
+                        Den danske vandforsyning er karakteriseret ved et højt kalkindhold og kan indeholde spor af
+                        pesticider, tungmetaller og PFAS. Pesticider kan transporteres til grundvandet via regnvand,
+                        mens tungmetaller typisk stammer fra miljøforurening. PFAS – ofte omtalt som evighedskemikalier
+                        –
+                        er ligeledes påvist i dele af den danske vandforsyning.
+                    </p>
+                </div>
+
+                <nav class="contaminants-actions" aria-label="Urenhedskategorier">
+                    <a href="#pesticider" class="pill-btn">Pesticider</a>
+                    <a href="#tungmetaller" class="pill-btn">Tungmetaller</a>
+                    <a href="#pfas" class="pill-btn">PFAS</a>
+                </nav>
+            </div>
+        </section>
+
+
+        <section class="grid_1-1">
+            <div>
+                <h1 class="big-number">
+                    <span class="js-count" data-target="96" aria-live="polite">0</span>
+                </h1>
+                <h2>kommuner har haft pesticider i drikkevandet</h2>
+                <p>Fanø og Læsø er de eneste kommuner, hvor der ikke er fundet pesticider i drikkevandet de seneste
+                    fem
+                    år. I 2024
+                    indeholdt 51,8 % af de undersøgte drikkevandsboringer pesticidrester. Selvom boringer med for
+                    høje
+                    værdier typisk
+                    lukkes, kan der stadig forekomme fund.</p>
+                <a class="knap" href="danmarkskort.html">Tjek din kommunes vandkvalitet</a>
+            </div>
+        </section>
+
+        <!-- CTA-produkter (2 kort) – egen grid-klasse -->
+        <section class="products-wrap" aria-labelledby="alle-produkter">
+            <h2 id="alle-produkter">Alle produkter</h2>
+
+            <div class="products-grid">
+                <article class="p-card">
+                    <a href="produkter.html" class="p-media">
+                        <img src="Images/Brusehoved.webp" alt="Brusehoved">
+                    </a>
+                    <h3 class="p-title">Brusehoved</h3>
+                    <p class="p-price">599 DKK</p>
+                </article>
+
+                <article class="p-card">
+                    <a href="produkter.html" class="p-media">
+                        <img src="Images/Stortfilter.webp" alt="Stort filter">
+                    </a>
+                    <h3 class="p-title">Store filter</h3>
+                    <p class="p-price">199 DKK</p>
+                </article>
+
+                <article class="p-card">
+                    <a href="produkter.html" class="p-media">
+                        <img src="Images/Vandfilter.webp" alt="Vandfilter til hane">
+                    </a>
+                    <h3 class="p-title">Vandfilter</h3>
+                    <p class="p-price">499 DKK</p>
+                </article>
+
+                <article class="p-card">
+                    <a href="produkter.html" class="p-media">
+                        <img src="Images/Lillefilter.webp" alt="Lille filter">
+                    </a>
+                    <h3 class="p-title">Lille filter</h3>
+                    <p class="p-price">149 DKK</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-overlay"></div>
+
+        <div class="footer-content">
+            <div class="footer-column footer-column--left">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="#">Viden om vand</a></li>
+                    <li><a href="#">Tjek vandkvalitet</a></li>
+                    <li><a href="#">Videnskaben</a></li>
+                    <li><a href="#">Installation</a></li>
+                    <li><a href="#">Produkter</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-column--mid">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="#">Om os</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Kontakt os</a></li>
+                    <li><a href="#">Handelsbetingelser</a></li>
+                    <li><a href="#">Privatlivspolitik</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-column--right">
+                <h3>Bestil din vandrapport</h3>
+                <p>Få en gratis vandrapport og spar 100 kr. på din første ordre ved at udfylde formularen!</p>
+
+                <form class="water-report-form">
+                    <input type="text" placeholder="Indtast dit fornavn">
+                    <input type="email" placeholder="Indtast din email adresse">
+                    <select>
+                        <option>Vælg din kommune</option>
+                        <option>København</option>
+                        <option>Frederiksberg</option>
+                        <option>Aarhus</option>
+                        <option>Odense</option>
+                        <option>Aalborg</option>
+                    </select>
+                    <button type="submit" class="btn-primary">Send</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom__inner">
+                <div class="social-icons">
+                    <img src="Images/instagram.webp" alt="Instagram">
+                    <img src="Images/facebook.webp" alt="facebook">
+                    <img src="Images/tiktok.webp" alt="tiktok">
+                    <img src="Images/youtube.webp" alt="youtube">
+                </div>
+                <p class="footer-copyright">© 2025 AQUA – Alle rettigheder forbeholdes.</p>
+                <div class="payment-icons">
+                    <img src="Images/applepay.webp" alt="applepay">
+                    <img src="Images/visa.webp" alt="Visa">
+                    <img src="Images/mobilepay.webp" alt="Mobilepay">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.querySelector('header.site');
+            const btn = header?.querySelector('.burger');
+            if (!header || !btn) return;
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                const open = header.classList.toggle('menu-open');
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            });
+        });
+    </script>
+    <script>
+        (function () {
+            const el = document.querySelector('.js-count');
+            if (!el) return;
+
+            const target = parseInt(el.dataset.target, 10) || 0;
+            const duration = 1200; // ms
+            const easeOut = t => 1 - Math.pow(1 - t, 4);
+
+            const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            function startCount() {
+                // Kør kun én gang
+                if (el.dataset.counted === 'true') return;
+                el.dataset.counted = 'true';
+
+                if (prefersReduced) {
+                    el.textContent = target.toLocaleString('da-DK');
+                    return;
+                }
+
+                const t0 = performance.now();
+                function tick(now) {
+                    const p = Math.min((now - t0) / duration, 1);
+                    const val = Math.floor(target * easeOut(p));
+                    el.textContent = val.toLocaleString('da-DK');
+                    if (p < 1) requestAnimationFrame(tick);
+                }
+                requestAnimationFrame(tick);
+            }
+
+            // Start når tallet kommer i view
+            const io = new IntersectionObserver(
+                entries => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            startCount();
+                            io.disconnect(); // ikke nødvendigt mere
+                        }
+                    });
+                },
+                { threshold: 0.5 } // ~50% synligt
+            );
+
+            io.observe(el);
+        })();
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const figure = document.querySelector('.compare .compare-figure');
+            if (!figure) return;
+
+            let dragging = false;
+
+            function setPos(clientX) {
+                const rect = figure.getBoundingClientRect();
+                const x = Math.min(Math.max(0, clientX - rect.left), rect.width);
+                const pct = (x / rect.width) * 100;
+                figure.style.setProperty('--pos', pct + '%'); // <-- styrer både clip og håndtag
+            }
+
+            const start = (e) => {
+                dragging = true;
+                const x = e.touches ? e.touches[0].clientX : e.clientX;
+                setPos(x);
+            };
+            const move = (e) => {
+                if (!dragging) return;
+                const x = e.touches ? e.touches[0].clientX : e.clientX;
+                setPos(x);
+            };
+            const end = () => { dragging = false; };
+
+            figure.addEventListener('mousedown', start);
+            window.addEventListener('mousemove', move);
+            window.addEventListener('mouseup', end);
+
+            figure.addEventListener('touchstart', start, { passive: true });
+            window.addEventListener('touchmove', move, { passive: true });
+            window.addEventListener('touchend', end, { passive: true });
+        });
+    </script>
+
+</body>
+
+</html>

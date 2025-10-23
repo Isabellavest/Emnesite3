@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap" rel="stylesheet">
+
+    <!-- Globale styles (beholdes) -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+
+    <!-- Forside-specifik styling (ligger sidst så den overskriver) -->
+    <link rel="stylesheet" href="home.css">
+
+    <title>Forside</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png?v=2">
+    <link rel="manifest" href="favicon_io/site.webmanifest?v=2">
+</head>
+
+<body class="home-landing">
+    <header class="site">
+        <div class="topbar">
+            <div class="logo">
+                <a href="index.html" aria-label="Til forsiden">
+                    <img src="Images/LOGO.webp" alt="Aqua logo" width="120" height="64" loading="eager">
+                </a>
+            </div>
+
+            <nav id="site-nav" class="main-nav" aria-label="Hovedmenu">
+                <ul class="menu">
+
+                    <!-- PRODUKTER -->
+                    <li class="has-sub">
+                        <a href="produkter.html">Produkter</a>
+                        <div class="submenu" role="menu">
+                            <div class="mega-inner mega-3">
+                                <ul class="mega-list">
+                                    <li><a href="produkter.html#vandfilter">Vandfilter</a></li>
+                                    <li><a href="produkter.html#brusehoved">Brusehoved</a></li>
+                                    <li><a href="produkter.html#tilbehor">Tilbehør</a></li>
+                                </ul>
+
+                                <a class="mega-card" href="produkter.html#vandfilter">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Stortfilter.webp" alt="Vandfilter – stort" loading="lazy">
+                                    </div>
+                                    <h4>Vandfilter</h4>
+                                    <p>Reducerer pesticider, PFAS og tungmetaller i vandet.</p>
+                                </a>
+
+                                <a class="mega-card" href="produkter.html#brusehoved">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Brusehoved.webp" alt="Brusehoved" loading="lazy">
+                                    </div>
+                                    <h4>Brusehoved</h4>
+                                    <p>Filtreret brusevand for sundere hud og hår.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- INFORMATION -->
+                    <li class="has-sub">
+                        <a href="information.html">Information</a>
+                        <div class="submenu" role="menu">
+                            <div class="mega-inner mega-3">
+                                <ul class="mega-list">
+                                    <li><a href="information.html#omos">Om os</a></li>
+                                    <li><a href="information.html#videnskaben">Videnskaben</a></li>
+                                    <li><a href="danmarkskort.html">Tjek din vandkvalitet</a></li>
+                                    <li><a href="information.html#installation">Installation</a></li>
+                                </ul>
+
+                                <a class="mega-card" href="information.html#videnskaben">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Salt.webp" alt="Salt" loading="lazy">
+                                        <img src="Images/Kul.webp" alt="Aktivt kul" loading="lazy">
+                                    </div>
+                                    <h4>Videnskaben</h4>
+                                    <p>Bag filteret – dokumenteret effektiv filtrering.</p>
+                                </a>
+
+                                <a class="mega-card mega-card--map" href="danmarkskort.html">
+                                    <div class="mega-thumb">
+                                        <img src="Images/danmarkskort.webp" alt="Vandkvalitet i Danmark" loading="lazy">
+                                    </div>
+                                    <h4>Vandkvalitet</h4>
+                                    <p>Se vandkvaliteten i din kommune med interaktivt kort.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- OM OS -->
+                    <li class="has-sub">
+                        <a href="information.html#omos">Om os</a>
+                        <div class="submenu">
+                            <div class="mega-inner mega-3">
+                                <!-- Venstre link-kolonne -->
+                                <ul class="mega-list">
+                                    <li><a href="information.html">Kontakt os</a></li>
+                                    <li><a href="information.html">Returnering</a></li>
+                                    <li><a href="information.html">Abonnement</a></li>
+                                </ul>
+
+                                <!-- Kort 1 -->
+                                <a class="mega-card" href="produkter.html#vandfilter">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Stortfilter.webp" alt="Stort filter">
+                                    </div>
+                                    <h4>Vandfilter</h4>
+                                    <p>Reducerer pesticider, PFAS og tungmetaller i vandet.</p>
+                                </a>
+
+                                <!-- Kort 2 -->
+                                <a class="mega-card" href="produkter.html#brusehoved">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Brusehoved.webp" alt="Brusehoved">
+                                    </div>
+                                    <h4>Brusehoved</h4>
+                                    <p>Filtreret brusevand for sundere hud og hår.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- KORT -->
+                    <li class="has-sub">
+                        <a href="danmarkskort.html">Tjek din vandkvalitet</a>
+                        <div class="submenu" role="menu">
+                            <div class="mega-inner mega-3">
+                                <ul class="mega-list">
+                                    <li><a href="information.html#omos">Om os</a></li>
+                                    <li><a href="information.html#videnskaben">Videnskaben</a></li>
+                                    <li><a href="danmarkskort.html">Tjek din vandkvalitet</a></li>
+                                    <li><a href="information.html#installation">Installation</a></li>
+                                </ul>
+
+                                <a class="mega-card" href="information.html#videnskaben">
+                                    <div class="mega-thumb">
+                                        <img src="Images/Salt.webp" alt="Salt" loading="lazy">
+                                        <img src="Images/Kul.webp" alt="Aktivt kul" loading="lazy">
+                                    </div>
+                                    <h4>Videnskaben</h4>
+                                    <p>Bag filteret – dokumenteret effektiv filtrering.</p>
+                                </a>
+
+                                <a class="mega-card mega-card--map" href="danmarkskort.html">
+                                    <div class="mega-thumb">
+                                        <img src="Images/danmarkskort.webp" alt="Vandkvalitet i Danmark" loading="lazy">
+                                    </div>
+                                    <h4>Vandkvalitet</h4>
+                                    <p>Se vandkvaliteten i din kommune med interaktivt kort.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- SØG (lå som <div> inde i <ul> før; nu korrekt som <li>) -->
+                    <li id="site-search" class="menu-search">
+                        <form class="site-search" role="search" action="search.html" method="get">
+                            <label for="q" class="sr-only">Søg</label>
+                            <span class="search-label">Søg</span>
+                            <input id="q" name="q" type="search" placeholder="" autocomplete="off" />
+                            <button class="search-btn" aria-label="Søg">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="11" cy="11" r="7"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                            </button>
+                        </form>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <!-- Burger -->
+            <button class="burger" aria-label="Åbn menu" aria-controls="site-nav" aria-expanded="false">
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION: Nyd rent vand -->
+        <section class="hl-hero">
+            <img src="Images/Vandbaggrund.webp" alt="Baggrund med vandbølge" class="hl-hero__bg" />
+
+            <div class="hl-hero__inner">
+                <div class="hl-hero__glass">
+                    <p class="hl-hero__overline">Aqua</p>
+                    <h1>Nyd rent vand – hver dag</h1>
+                    <p class="hl-hero__lead">
+                        Filtrér kalk, mikroplast og uønskede stoffer direkte ved hanen. En nem upgrade til din hverdag.
+                    </p>
+                    <div class="hl-hero__btns">
+                        <a href="produkter.html" class="btn-outline">Se produkter</a>
+                        <a href="danmarkskort.html" class="btn-outline">Tjek din kommune</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- OM AQUA / INTRO + FEATURES -->
+        <section class="about-intro" aria-labelledby="about-title">
+            <div class="about-intro__grid">
+                <!-- Venstre kolonne -->
+                <div>
+                    <p class="overline">Om Aqua</p>
+                    <h2 id="about-title">
+                        Vi er glade for at byde dig velkommen til vores univers.
+                        Vi er et team, der hjælper dig med renere vand i hverdagen –
+                        enkelt, æstetisk og effektivt.
+                    </h2>
+                </div>
+
+                <!-- Højre kolonne -->
+                <div class="about-intro__side">
+                    <p>Vi tager hånd om hver detalje – fra materialer til installation.</p>
+                    <a href="information.html#omos" class="btn btn-outline">
+                        Lær mere
+                        <span aria-hidden="true">○</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Feature-kort -->
+            <div class="feature-cards">
+                <a class="feature-card" href="information.html#videnskaben">
+                    <img src="Images/Kul.webp" alt="">
+                    <span class="feature-card__label">
+                        <strong>Plantest</strong>
+                        <small>Uafhængige analyser</small>
+                    </span>
+                </a>
+
+                <a class="feature-card" href="information.html#videnskaben">
+                    <img src="Images/Reagensglas.webp" alt="">
+                    <span class="feature-card__label">
+                        <strong>Info</strong>
+                        <small>Kort, klar viden</small>
+                    </span>
+                </a>
+
+                <a class="feature-card" href="produkter.html#brusehoved">
+                    <img src="Images/Brusehoved.webp" alt="">
+                    <span class="feature-card__label">
+                        <strong>Feature</strong>
+                        <small>Udskift filter på 30 sek</small>
+                    </span>
+                </a>
+
+                <a class="feature-card" href="information.html#abonnement">
+                    <img src="Images/Lillefilter.webp" alt="">
+                    <span class="feature-card__label">
+                        <strong>App</strong>
+                        <small>Påmindelser & forbrug</small>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- HERO (glas-card layout) -->
+        <section class="hero">
+            <div class="hero__inner">
+                <div class="hero__text">
+                    <h1>Et filtersystem udviklet i samarbejde med specialister i vandkvalitet</h1>
+                    <p>Vores filtre bevarer de gode mineraler – og fjerner det, du ikke vil have i glasset.</p>
+                    <a href="information.html" class="btn-glass">Sådan virker det</a>
+                </div>
+
+                <div class="hero__image">
+                    <div class="image-glass">
+                        <img src="Images/Brusehovedettransparant.webp" alt="Brusehoved med filter">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PRODUKTER (ensartede kort) -->
+        <section class="products">
+            <h2>Alle produkter</h2>
+            <div class="product-grid">
+                <a class="product-card" href="produkter.html#vandhane">
+                    <img src="Images/Vandfilter.webp" alt="Hane-monteret filter" width="140" height="140"
+                        loading="lazy">
+                    <p>Køkken</p>
+                </a>
+                <a class="product-card" href="produkter.html#kande">
+                    <img src="Images/Stortfilter.webp" alt="Filterkande" width="140" height="140" loading="lazy">
+                    <p>Kande</p>
+                </a>
+                <a class="product-card" href="produkter.html#patroner">
+                    <img src="Images/Lillefilter.webp" alt="Filterpatroner" width="140" height="140" loading="lazy">
+                    <p>Filterpatroner</p>
+                </a>
+                <a class="product-card" href="produkter.html#brusehoved">
+                    <img src="Images/Brusehoved.webp" alt="Brusefilter" width="140" height="140" loading="lazy">
+                    <p>Bruser</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- ============ COMPARE-KORT ============ -->
+        <section class="compare" aria-label="Sammenlign filter før/efter">
+            <div class="compare-card">
+                <header class="compare-header">
+                    <h2>Filter efter 3 måneder</h2>
+                    <p>
+                        Filtrene reducerer urenheder som kalk, pesticider, tungmetaller og PFAS.
+                        Disse urenheder kan udtørre og ælde din hud, reducere dit hårs styrke, glans og farve.
+                    </p>
+                </header>
+
+                <!-- NEW: range-driven compare -->
+                <div class="cmp" style="--pos:50">
+                    <img class="cmp-after" src="Images/Rentfilter.webp" alt="Rent filter">
+                    <img class="cmp-before" src="Images/Beskidtfilter.webp" alt="Brugt filter">
+
+                    <!-- the slider controls the split -->
+                    <input class="cmp-range" type="range" min="0" max="100" value="50"
+                        aria-label="Træk for at sammenligne før/efter">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FAKTA (med counter) -->
+        <section class="facts" aria-labelledby="facts-heading">
+            <h2 id="facts-heading" class="sr-only">Fakta</h2>
+            <h1 aria-hidden="true"><span class="highlight js-count" data-target="96">0</span></h1>
+            <h2>kommuner har haft pesticider i drikkevandet</h2>
+            <p>Fanø og Læsø er de eneste kommuner, hvor der ikke er fundet pesticider i drikkevandet de seneste
+                fem
+                år. I 2024
+                indeholdt 51,8 % af de undersøgte drikkevandsboringer pesticidrester. Selvom boringer med for
+                høje
+                værdier typisk
+                lukkes, kan der stadig forekomme fund.</p>
+            <a class="knap" href="danmarkskort.html">Tjek din kommunes vandkvalitet</a>
+        </section>
+
+        <!-- CTA – “A life with clean water” -->
+        <section class="cta">
+            <h2 id="cta-heading" class="sr-only">Klar til at se produkter?</h2>
+            <div class="cta__image-wrapper">
+                <img src="Images/Watercallhero.webp" alt="A life with clean water is calling">
+            </div>
+
+            <!-- Swipe-knap -->
+            <div class="cta-swipe" data-target="produkter.html">
+                <span class="cta-swipe__label">Swipe for at se produkter</span>
+                <span class="cta-swipe__handle">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.31 1.77.57 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.48-1.09a2 2 0 0 1 2.11-.45c.83.26 1.7.45 2.6.57A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                </span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-overlay"></div>
+
+        <div class="footer-content">
+            <div class="footer-column footer-column--left">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="information.html#viden">Viden om vand</a></li>
+                    <li><a href="danmarkskort.html">Tjek vandkvalitet</a></li>
+                    <li><a href="information.html#videnskaben">Videnskaben</a></li>
+                    <li><a href="information.html#installation">Installation</a></li>
+                    <li><a href="produkter.html">Produkter</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-column--mid">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="information.html#omos">Om os</a></li>
+                    <li><a href="information.html#faq">FAQ</a></li>
+                    <li><a href="information.html#kontakt">Kontakt os</a></li>
+                    <li><a href="information.html#handel">Handelsbetingelser</a></li>
+                    <li><a href="information.html#privatliv">Privatlivspolitik</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-column--right">
+                <h3>Bestil din vandrapport</h3>
+                <p>Få en gratis vandrapport og spar 100 kr. på din første ordre ved at udfylde formularen!</p>
+
+                <form class="water-report-form">
+                    <label class="sr-only" for="fname">Fornavn</label>
+                    <input id="fname" type="text" placeholder="Indtast dit fornavn" autocomplete="given-name">
+
+                    <label class="sr-only" for="email">Email</label>
+                    <input id="email" type="email" placeholder="Indtast din email adresse" autocomplete="email">
+
+                    <label class="sr-only" for="kommune">Kommune</label>
+                    <select id="kommune">
+                        <option value="">Vælg din kommune</option>
+                        <option>København</option>
+                        <option>Frederiksberg</option>
+                        <option>Aarhus</option>
+                        <option>Odense</option>
+                        <option>Aalborg</option>
+                    </select>
+                    <button type="submit" class="btn-primary">Send</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom__inner">
+                <div class="social-icons">
+                    <img src="Images/instagram.webp" alt="Instagram" loading="lazy">
+                    <img src="Images/facebook.webp" alt="Facebook" loading="lazy">
+                    <img src="Images/tiktok.webp" alt="TikTok" loading="lazy">
+                    <img src="Images/youtube.webp" alt="YouTube" loading="lazy">
+                </div>
+                <p class="footer-copyright">© 2025 AQUA – Alle rettigheder forbeholdes.</p>
+                <div class="payment-icons">
+                    <img src="Images/applepay.webp" alt="Apple Pay" loading="lazy">
+                    <img src="Images/visa.webp" alt="Visa" loading="lazy">
+                    <img src="Images/mobilepay.webp" alt="MobilePay" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script>
+        // Burger toggle
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.querySelector('header.site');
+            const btn = header?.querySelector('.burger');
+            if (!header || !btn) return;
+
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                const open = header.classList.toggle('menu-open');
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            });
+        });
+    </script>
+
+    <!-- Counter (bruger .js-count i FAKTA) -->
+    <script>
+        (function () {
+            const el = document.querySelector('.js-count');
+            if (!el) return;
+
+            const target = parseInt(el.dataset.target, 10) || 0;
+            const duration = 1200;
+            const easeOut = t => 1 - Math.pow(1 - t, 4);
+            const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            function startCount() {
+                if (el.dataset.counted === 'true') return;
+                el.dataset.counted = 'true';
+
+                if (prefersReduced) { el.textContent = target.toLocaleString('da-DK'); return; }
+
+                const t0 = performance.now();
+                function tick(now) {
+                    const p = Math.min((now - t0) / duration, 1);
+                    const val = Math.floor(target * easeOut(p));
+                    el.textContent = val.toLocaleString('da-DK');
+                    if (p < 1) requestAnimationFrame(tick);
+                }
+                requestAnimationFrame(tick);
+            }
+
+            const io = new IntersectionObserver(
+                entries => entries.forEach(entry => {
+                    if (entry.isIntersecting) { startCount(); io.disconnect(); }
+                }),
+                { threshold: 0.5 }
+            );
+            io.observe(el);
+        })();
+    </script>
+
+    <!-- Keyboard shortcut for søg (/) -->
+    <script>
+        document.addEventListener('keydown', e => {
+            if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) {
+                const q = document.getElementById('q'); if (q) { e.preventDefault(); q.focus(); }
+            }
+        });
+    </script>
+
+    <!-- Range-komponent init (bevares hvis brugt andre steder) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.cmp').forEach(cmp => {
+                const range = cmp.querySelector('.cmp-range');
+                if (!range) return;
+                const update = () => cmp.style.setProperty('--pos', range.value);
+                range.addEventListener('input', update);
+                update();
+            });
+        });
+    </script>
+    <!-- SWIPE KNAP FORSIDE  -->
+    <script>
+        (function () {
+            var swipe = document.querySelector('.home-landing .cta-swipe');
+            if (!swipe) return;
+
+            var handle = swipe.querySelector('.cta-swipe__handle');
+            var label = swipe.querySelector('.cta-swipe__label');
+            var target = swipe.getAttribute('data-target') || 'produkter.html';
+
+            var dragging = false;
+            var startX = 0;
+            var startLeft = 8; // initial position
+            var maxLeft = 0;
+
+            function px(n) { return n + 'px'; }
+
+            function calcMax() {
+                var trackW = swipe.clientWidth;
+                var knobW = handle.clientWidth;
+                maxLeft = trackW - knobW - 8; // 8px padding højre
+            }
+
+            function setLeft(x) {
+                calcMax();
+                if (x < 8) x = 8; if (x > maxLeft) x = maxLeft;
+                handle.style.left = px(x);
+            }
+
+            function pageX(evt) {
+                if (evt.touches && evt.touches[0]) return evt.touches[0].clientX;
+                return evt.clientX;
+            }
+
+            function down(evt) {
+                dragging = true;
+                startX = pageX(evt);
+                var knobRect = handle.getBoundingClientRect();
+                var trackRect = swipe.getBoundingClientRect();
+                startLeft = knobRect.left - trackRect.left;
+                evt.preventDefault();
+            }
+
+            function move(evt) {
+                if (!dragging) return;
+                var dx = pageX(evt) - startX;
+                setLeft(startLeft + dx);
+            }
+
+            function up() {
+                if (!dragging) return;
+                dragging = false;
+
+                var knobRect = handle.getBoundingClientRect();
+                var trackRect = swipe.getBoundingClientRect();
+                var left = knobRect.left - trackRect.left;
+
+                // Succes ved 90% til højre
+                calcMax();
+                if (left >= maxLeft * 0.9) {
+                    label.textContent = 'Åbner produkter…';
+                    setLeft(maxLeft);
+                    setTimeout(function () { window.location.href = target; }, 150);
+                } else {
+                    setLeft(8); // tilbage til start
+                }
+            }
+
+            // mouse + touch
+            swipe.addEventListener('mousedown', down);
+            swipe.addEventListener('touchstart', down);
+            window.addEventListener('mousemove', move);
+            window.addEventListener('touchmove', move);
+            window.addEventListener('mouseup', up);
+            window.addEventListener('touchend', up);
+
+            // keyboard fallback
+            swipe.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    window.location.href = target;
+                }
+            });
+
+            // init
+            setLeft(8);
+            window.addEventListener('resize', function () { setLeft(8); });
+        })();
+    </script>
+</body>
+
+</html>

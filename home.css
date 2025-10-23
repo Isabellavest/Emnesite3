@@ -1,0 +1,868 @@
+/************************************************************
+  AQUA – FORSIDE (SCOPET)
+  Alt her gælder kun på sider hvor <body class="home-landing">
+*************************************************************/
+
+/* ========== 0) VARIABLER & BASIS ========== */
+.home-landing {
+  /* Farver */
+  --teal-900: #0b4d56; /* mørk baggrundstop */
+  --teal-800: #0f6d7b; /* mørk baggrundsbund */
+  --teal-700: #0e5c65; /* knap-tekst / accent */
+  --text-on-teal: #ffffff;
+  --text-subtle: #d8f2f4;
+
+  /* Effekter */
+  --shadow-lg: 0 40px 60px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 20px 40px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 12px 28px rgba(0, 0, 0, 0.35);
+
+  color: var(--text-on-teal);
+}
+
+/* Scroll fix – din gamle .home-landing{overflow:hidden} låste siden */
+.home-landing {
+  overflow-x: clip; /* undgå horisontal scroll */
+  overflow-y: auto; /* tillad vertikal scroll */
+}
+html,
+body {
+  height: auto;
+  overflow-y: auto;
+}
+
+/* ========== 1) SIDEBAGGRUND & SEKTIONSRHYTME ========== */
+.home-landing main {
+  background: #ffffff;
+}
+.home-landing section {
+  width: min(1100px, 92vw);
+  margin-inline: auto;
+  padding-block: clamp(60px, 8vw, 100px);
+}
+
+/* ========================================================
+   HERO – Nyd rent vand – hver dag
+======================================================== */
+/* =========================
+   HERO – Nyd rent vand (full-bleed)
+   ========================= */
+.home-landing section.hl-hero {
+  /* gør denne sektion edge-to-edge, uden standard section-width */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 0; /* ingen ekstra top/bund-padding */
+  position: relative;
+  min-height: clamp(360px, 52vh, 520px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #0f6d7b; /* fallback hvis billedet ikke loader */
+}
+
+/* baggrundsbillede */
+.home-landing .hl-hero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* løft bølgen lidt højere som på reference */
+  object-position: 50% 22%;
+  filter: brightness(0.95) contrast(1.06) saturate(1.02);
+}
+
+/* diskret vignette for dybde (nederst mørkere) */
+.home-landing section.hl-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 55%,
+    rgba(0, 0, 0, 0.25) 100%
+  );
+  pointer-events: none;
+}
+
+/* glasboksen med tekst */
+.home-landing .hl-hero__glass {
+  position: relative;
+  z-index: 1;
+  width: min(980px, calc(100% - 64px)); /* smallere og centreret */
+  margin: clamp(28px, 6vw, 56px) auto;
+  padding: clamp(22px, 4.5vw, 40px);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px) saturate(1.15);
+  -webkit-backdrop-filter: blur(12px) saturate(1.15);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7),
+    0 24px 40px rgba(0, 0, 0, 0.32);
+}
+
+/* lille kantlys som på reference */
+.home-landing .hl-hero__glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    60% 55% at 18% -10%,
+    rgba(255, 255, 255, 0.35),
+    transparent 75%
+  );
+  pointer-events: none;
+}
+
+/* typografi i glasboksen */
+.home-landing .hl-hero__overline {
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #cbeff6;
+  margin: 0 0 8px;
+}
+
+.home-landing .hl-hero__glass h1 {
+  font-family: "Times New Roman", Times, serif;
+  color: #fff;
+  margin: 0 0 0.6em;
+  line-height: 1.15;
+  font-size: clamp(1.9rem, 3.4vw, 2.6rem); /* lidt mindre, tættere på ref. */
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.home-landing .hl-hero__glass p {
+  color: #e9f6f8;
+  margin: 0 0 1.6em;
+  max-width: 62ch;
+  font-size: 1.06rem;
+}
+
+/* knapper – dine eksisterende varianter */
+.home-landing .hl-hero__btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ========================================================
+   2) HERO – glas-morphism kort m. produkt på “pude”
+======================================================== */
+/* ========================================================
+   HERO – Fuld bredde, centreret glas-kort, mørk dybde
+======================================================== */
+.home-landing .hero {
+  position: relative;
+  width: 100vw; /* fuld bredde */
+  min-height: 90vh; /* næsten hele skærmen */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #0b4d56 0%, #0f6d7b 100%);
+  box-shadow: inset 0 -80px 120px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+/* Glas-card centreret inde i hero */
+.home-landing .hero__inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: clamp(40px, 6vw, 100px);
+  width: min(1200px, 90vw);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.05)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 32px;
+  padding: clamp(60px, 8vw, 100px);
+  backdrop-filter: blur(20px) saturate(1.1);
+  -webkit-backdrop-filter: blur(20px) saturate(1.1);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4),
+    0 40px 80px rgba(0, 0, 0, 0.35);
+  position: relative;
+  z-index: 1;
+}
+
+/* Lys refleks i kanten */
+.home-landing .hero__inner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    80% 70% at 20% -10%,
+    rgba(255, 255, 255, 0.3),
+    transparent 80%
+  );
+  pointer-events: none;
+}
+/* Tekst */
+.home-landing .hero__text h1 {
+  font-family: "Times New Roman", Times, serif;
+  color: #ffffff;
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 1.25;
+  margin-bottom: 20px;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
+}
+.home-landing .hero__text p {
+  color: #d8f2f4;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 28px;
+  max-width: 50ch;
+}
+
+/* Knap */
+.home-landing .btn-glass {
+  background: linear-gradient(180deg, #ffffffcc, #ffffffaa);
+  color: #0e5c65;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 1px solid #ffffff80;
+  text-decoration: none;
+  transition: 0.25s ease;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+.home-landing .btn-glass:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Produktbillede med “pude” effekt */
+.home-landing .hero__image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.home-landing .hero__image img {
+  width: 90%;
+  max-width: 360px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(255, 255, 255, 0.04)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 28px;
+  padding: 32px;
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  box-shadow: 0 40px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsivt */
+@media (max-width: 850px) {
+  .home-landing .hero__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .home-landing .hero__image img {
+    margin-top: 40px;
+  }
+}
+
+/* ========================================================
+   3) PRODUKTER – ens “cards” på hvid baggrund
+======================================================== */
+.home-landing .products {
+  background: #fff;
+  color: var(--teal-800);
+  text-align: center;
+  border-radius: 0 0 40px 40px; /* lille runding i bunden = blød overgang */
+}
+.home-landing .products h2 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+.home-landing .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+.home-landing .product-card {
+  display: grid;
+  place-items: center;
+  gap: 8px;
+
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.home-landing .product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+.home-landing .product-card img {
+  width: 120px; /* tidligere 70px */
+  height: auto;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+.home-landing .product-card:hover img {
+  transform: scale(1.08); /* lille zoom-effekt på hover */
+}
+
+/* ========================================================
+   4) CTA – “A life with clean water”
+======================================================== */
+.home-landing .cta {
+  background: linear-gradient(180deg, #0f5c68 0%, #0b4049 100%);
+  border-radius: 28px;
+  box-shadow: var(--shadow-lg);
+}
+.home-landing .cta__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: clamp(40px, 6vw, 80px);
+}
+.home-landing .cta__text h2 {
+  font-size: clamp(2.2rem, 3.4vw, 3rem);
+  line-height: 1.2;
+}
+.home-landing .cta__text span {
+  color: #b6f2ff;
+}
+.home-landing .cta__img img {
+  width: 100%;
+  max-width: 280px;
+  margin: auto;
+  display: block;
+}
+
+/* ========== CTA – responsiv ========== */
+@media (max-width: 800px) {
+  .home-landing .cta__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+/* ========================================================
+   5) FAKTA – lys sektion med gradienttal
+======================================================== */
+.home-landing .facts {
+  background: #fff;
+  color: var(--teal-800);
+  text-align: center;
+  padding: 80px 20px;
+}
+.home-landing .highlight {
+  background: linear-gradient(90deg, #0e6d7b, #18a3b8);
+  /* clip til tekst – både standard og webkit */
+  background-clip: text; /* Firefox/modern */
+  -webkit-background-clip: text; /* Chrome/Safari/Edge */
+  -webkit-text-fill-color: transparent;
+  font-size: clamp(3rem, 5vw, 5rem);
+  font-weight: 700;
+}
+.home-landing .btn-outline {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  border: 2px solid var(--teal-800);
+  color: var(--teal-800);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+.home-landing .btn-outline:hover {
+  background: var(--teal-800);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/************************************************************
+  CTA – "A life with clean water"
+  Design: glasagtigt kort, centreret, elegant balance
+*************************************************************/
+
+.home-landing .cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(60px, 8vw, 100px);
+  background: linear-gradient(180deg, #0b535f 0%, #0f6d7b 100%);
+  border-radius: 36px;
+  box-shadow: 0 40px 60px rgba(0, 0, 0, 0.45);
+}
+
+.home-landing .cta__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: clamp(40px, 6vw, 80px);
+  padding: clamp(40px, 6vw, 80px);
+
+  /* Glasmorphism look */
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.05)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 32px;
+  backdrop-filter: blur(16px) saturate(1.1);
+  -webkit-backdrop-filter: blur(16px) saturate(1.1);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.3),
+    0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Lys refleks */
+.home-landing .cta__inner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    70% 60% at 20% -20%,
+    rgba(255, 255, 255, 0.35),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+/* Tekst */
+.home-landing .cta__text {
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+.home-landing .cta__text h2 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(2.4rem, 4vw, 3rem);
+  line-height: 1.25;
+  margin: 0;
+}
+.home-landing .cta__text span {
+  color: #b7edf3; /* Lidt lysere accentfarve */
+}
+
+/* Billede – glas-effekt med drop shadow */
+.home-landing .cta__img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.home-landing .cta__img img {
+  width: 85%;
+  max-width: 340px;
+  border-radius: 28px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(255, 255, 255, 0.04)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 24px;
+  backdrop-filter: blur(12px) saturate(1.1);
+  -webkit-backdrop-filter: blur(12px) saturate(1.1);
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.45));
+}
+
+/* Responsivt */
+@media (max-width: 800px) {
+  .home-landing .cta__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .home-landing .cta__img img {
+    margin-top: 30px;
+    width: 70%;
+  }
+}
+/************************************************************
+  CTA – Billedversion
+  Bruges når CTA'en er ét færdigt designbillede
+*************************************************************/
+
+.home-landing .cta {
+  background: #ffffff; /* hvid baggrund som i reference */
+  padding: clamp(80px, 10vw, 120px) 0;
+  display: flex;
+  justify-content: center;
+}
+
+.home-landing .cta__image-wrapper {
+  width: min(1000px, 92vw);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+.home-landing .cta__image-wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
+}
+
+/* container for CTA + swipe */
+.home-landing .cta {
+  position: relative;
+  background: #fff;
+  padding: clamp(80px, 10vw, 120px) 0;
+  display: flex;
+  justify-content: center;
+}
+.home-landing .cta__image-wrapper {
+  width: min(1000px, 92vw);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+.home-landing .cta__image-wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* swipe pill */
+.home-landing .cta-swipe {
+  --h: 58px;
+  position: absolute;
+  inset: auto 0 40px 0; /* under billedet, men ovenpå kortet */
+  margin-inline: auto;
+  width: min(540px, 86vw);
+  height: var(--h);
+  background: linear-gradient(180deg, #f7fbfc, #e9f3f5);
+  border: 1px solid #ffffff;
+  border-radius: 999px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  cursor: grab;
+}
+
+/* label */
+.home-landing .cta-swipe__label {
+  flex: 1;
+  text-align: center;
+  font-weight: 700;
+  color: #0e5c65;
+  user-select: none;
+}
+
+/* handle (knappen der trækkes) */
+.home-landing .cta-swipe__handle {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: calc(var(--h) - 16px);
+  height: calc(var(--h) - 16px);
+  background: linear-gradient(180deg, #ffffff, #f2f7f8);
+  border: 1px solid #ffffff;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+  transition: left 0.15s ease;
+  pointer-events: none; /* selve “grebet” fanges af containeren */
+}
+
+/* success state */
+.home-landing .cta-swipe.is-success {
+  background: linear-gradient(180deg, #dcfff1, #c5ffe7);
+  border-color: #ffffff;
+}
+.home-landing .cta-swipe.is-success .cta-swipe__label {
+  color: #065f46;
+}
+
+/* små skærme: lidt tættere på billedet */
+@media (max-width: 700px) {
+  .home-landing .cta-swipe {
+    inset: auto 0 -22px 0;
+  }
+}
+
+/* --- FORBEDRET VISUELT SWIPE --- */
+
+.home-landing .cta-swipe__handle svg {
+  color: #0e6d7b;
+  opacity: 0.8;
+}
+
+.home-landing .cta-swipe__handle::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 12px rgba(14, 109, 123, 0.6);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.home-landing .cta-swipe:active .cta-swipe__handle::after {
+  opacity: 1;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(14, 109, 123, 0.3);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(14, 109, 123, 0.5);
+  }
+}
+
+.home-landing .cta-swipe__handle {
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.home-landing .cta-swipe:hover .cta-swipe__label {
+  color: #0b4d56;
+}
+
+/* --- FAKTA-SEKTION GLASS-KNAP --- */
+.home-landing .facts .knap {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 12px 28px;
+  border-radius: 999px;
+  background: rgba(14, 109, 123, 0.08);
+  color: #0e6d7b;
+  border: 2px solid #0e6d7b;
+  font-weight: 600;
+  text-decoration: none;
+  backdrop-filter: blur(6px);
+  transition: all 0.25s ease;
+}
+
+.home-landing .facts .knap:hover {
+  background: #0e6d7b;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* spacing efter 'A life with clean water...' sektionen */
+.cta {
+  margin-bottom: 120px; /* giver luft i bunden */
+}
+
+/****************************************************
+  OM AQUA / INTRO + FEATURES (forside)
+*****************************************************/
+.home-landing .about-intro {
+  background: #fff;
+  color: #0b4d56;
+  width: min(1100px, 92vw);
+  margin: clamp(40px, 7vw, 80px) auto;
+}
+
+/* overline */
+.home-landing .about-intro .overline {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: #7fbfca;
+  margin: 0 0 10px;
+}
+
+/* grid */
+.home-landing .about-intro__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: clamp(24px, 4vw, 60px);
+  align-items: flex-start;
+  margin-bottom: clamp(22px, 4vw, 34px);
+}
+.home-landing .about-intro h2 {
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  line-height: 1.35;
+  margin: 0;
+  color: #0b2530;
+}
+.home-landing .about-intro__side p {
+  margin: 0 0 14px;
+  color: #264c55;
+}
+
+/* knap genbruger dine btn-varianter */
+.home-landing .about-intro .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* feature cards */
+.home-landing .feature-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(14px, 2vw, 22px);
+}
+.home-landing .feature-card {
+  position: relative;
+  display: block;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  isolation: isolate;
+  background: #f4f7f8;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+.home-landing .feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+.home-landing .feature-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.95) contrast(1.02);
+}
+
+/* mørk gradient i bunden som i dit screenshot */
+.home-landing .feature-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 55%;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.55));
+  z-index: 1;
+}
+
+/* label nederst venstre */
+.home-landing .feature-card__label {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  z-index: 2;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+}
+.home-landing .feature-card__label strong {
+  font-size: 1rem;
+  line-height: 1.1;
+}
+.home-landing .feature-card__label small {
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+/* responsiv */
+@media (max-width: 900px) {
+  .home-landing .about-intro__grid {
+    grid-template-columns: 1fr;
+  }
+  .home-landing .feature-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .home-landing .feature-cards {
+    grid-template-columns: 1fr;
+  }
+  .home-landing .feature-card img {
+    height: 170px;
+  }
+}
+/* ===== Compare slider ===== */
+/****************************************************
+  FILTER COMPARE (før/efter) – ren, samlet version
+****************************************************/
+
+/* === Compare (range-version) — læg nederst === */
+.cmp {
+  position: relative;
+  aspect-ratio: 16/6;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #0f3e42;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  --pos: 50; /* start i % */
+  --thumbW: 36px; /* knop-størrelse */
+}
+.cmp-after,
+.cmp-before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.cmp-before {
+  /* klip venstre billede efter --pos */
+  clip-path: inset(0 calc(100% - var(--pos) * 1%) 0 0);
+}
+
+/* range dækker hele kortet (ikke en lille bar i bunden) */
+.cmp-range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  cursor: ew-resize;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  z-index: 5;
+}
+
+/* center-linje i track */
+.cmp-range::-webkit-slider-runnable-track {
+  height: 100%;
+  background: linear-gradient(#fff, #fff) left/2px 100% no-repeat;
+  background-position: calc(var(--pos) * 1%) 0;
+}
+.cmp-range::-moz-range-track {
+  height: 100%;
+  background: linear-gradient(#fff, #fff) left/2px 100% no-repeat;
+  background-position: calc(var(--pos) * 1%) 0;
+}
+
+/* knop */
+.cmp-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: var(--thumbW);
+  height: var(--thumbW);
+  border-radius: 50%;
+  background: #fff;
+  border: 0;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+  margin-top: calc(50% - var(--thumbW) / 2); /* vertikalt centreret */
+}
+.cmp-range::-moz-range-thumb {
+  width: var(--thumbW);
+  height: var(--thumbW);
+  border-radius: 50%;
+  background: #fff;
+  border: 0;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cmp-before {
+    transition: clip-path 0.12s linear;
+  }
+}
